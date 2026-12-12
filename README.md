@@ -2,7 +2,7 @@
 
 Golden hour, blue hour, sunrise and sunset for any place on Earth and any day. About 70 lines, no dependencies, ESM with types.
 
-It is the sun math behind [noktur.app/golden-hour/](https://noktur.app/golden-hour/) (golden hour times for dozens of cities, in 16 languages) and the NOKTUR camera app's Light clock, so a time you get here is the time they show.
+It is the sun math behind [noktur.app/golden-hour/](https://noktur.app/golden-hour/) (golden hour times for 371 cities, in 17 languages) and the NOKTUR camera app's Light clock, so a time you get here is the time they show.
 
 ## Install
 
