@@ -1,0 +1,25 @@
+{
+  "name": "golden-hour-times",
+  "version": "1.0.0",
+  "description": "Golden hour, blue hour, sunrise and sunset for any place and day. No dependencies, ESM, with types. The sun math behind noktur.app/golden-hour/.",
+  "type": "module",
+  "main": "index.js",
+  "module": "index.js",
+  "types": "index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    }
+  },
+  "files": ["index.js", "index.d.ts", "README.md", "CHANGELOG.md", "LICENSE"],
+  "sideEffects": false,
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": { "node": ">=18" },
+  "keywords": ["golden hour", "blue hour", "sunrise", "sunset", "sun position", "photography", "twilight"],
+  "homepage": "https://noktur.app/golden-hour/",
+  "author": "NOKTUR (https://noktur.app)",
+  "license": "MIT"
+}
