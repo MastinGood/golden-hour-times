@@ -20,6 +20,8 @@
   "engines": { "node": ">=18" },
   "keywords": ["golden hour", "blue hour", "sunrise", "sunset", "sun position", "photography", "twilight"],
   "homepage": "https://noktur.app/golden-hour/",
+  "repository": { "type": "git", "url": "git+https://github.com/MastinGood/golden-hour-times.git" },
+  "bugs": { "url": "https://github.com/MastinGood/golden-hour-times/issues" },
   "author": "NOKTUR (https://noktur.app)",
   "license": "MIT"
 }
